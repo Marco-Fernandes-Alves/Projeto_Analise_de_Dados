@@ -1,0 +1,4 @@
+# demasiado grande para o GitHub (133 MB): extrai-se do .zip em data/raw/
+data/raw/household_power_consumption.txt
+__pycache__/
+.ipynb_checkpoints/

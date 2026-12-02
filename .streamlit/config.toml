@@ -1,0 +1,12 @@
+[client]
+toolbarMode = 'minimal'
+
+[theme]
+base = 'light'
+primaryColor = '#d63aa8'
+
+[server]
+showEmailPrompt = false
+
+[browser]
+gatherUsageStats = false
