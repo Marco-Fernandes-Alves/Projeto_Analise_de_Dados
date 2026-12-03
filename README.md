@@ -47,4 +47,3 @@ python src/tratamento.py
 | `src/` | Funções usadas pelo notebook e pelo dashboard |
 | `data/raw/` | Dados brutos, comprimidos (não alterar) |
 | `data/processed/` | Dados tratados e tabela de lacunas |
-| `relatorio/` | Relatório executivo (PDF) |
